@@ -1,1 +1,0 @@
-[Project abstract](RewardsSiteAbstract)
