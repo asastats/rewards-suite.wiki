@@ -11,7 +11,7 @@ It would consist of these two things:
 - Discord bot - ASA Stats Rewards bot
 - a web application - ASA Stats Rewards site
 
-They would interoperate with each other. In terms of rewards, GitHub would remain the same as it is now. Data from the Ongoing contributions spreadsheet which contains the rewards will be inserted into a SQL database. Website would completely replace the spreadsheet. Rewards suggestion posted with the Discord bot would appear automatically on the site.
+They would interoperate with each other. In terms of rewards, GitHub would remain the same as it is now. Data from the [Ongoing contributions spreadsheet](https://docs.google.com/spreadsheets/d/1UJ9ZyvV0fdcXAfpUNOsRa1aCmJko-QhF-BU4Wcu6Xog/edit?gid=238932857#gid=238932857) which contains the rewards will be inserted into a SQL database. Website would completely replace the spreadsheet. Rewards suggestion posted with the Discord bot would appear automatically on the site.
 
 Goals/problems solved with all of this are the following:
 
