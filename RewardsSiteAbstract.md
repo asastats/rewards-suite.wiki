@@ -32,7 +32,7 @@ I have to make a bit more research but it will probably be Python (with Flask/Dj
 Both, the Rewards site and the Discord bot will be completely open-source, available on ASA Stats GitHub as two separate repositories. The idea is to craft the documentation and functional concept at the beginning, then get into the technical details. I first started thinking about what would the Discord bot do.
 
 
-### 🤖 Discord bot🤖 
+## 🤖 Discord bot🤖 
 
 Command syntax: /command subcommand {value}
 
@@ -68,3 +68,5 @@ Users have the following subcommands available:
 - `/rewards describe {rwdtype}` 
   Displays a description of what this reward type implies + rewards per level=time spent (x damo per level) 
   
+
+## Website
